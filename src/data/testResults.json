@@ -1,0 +1,104 @@
+[
+  {
+    "runId": "run-001",
+    "testName": "login should succeed with valid credentials",
+    "severity": null,
+    "message": ""
+  },
+  {
+    "runId": "run-001",
+    "testName": "login should reject invalid password",
+    "severity": "low",
+    "message": "Error message text mismatch"
+  },
+  {
+    "runId": "run-001",
+    "testName": "dashboard loads within SLA",
+    "severity": "low",
+    "message": "Load time exceeded 2s threshold"
+  },
+  {
+    "runId": "run-001",
+    "testName": "user can update profile",
+    "severity": null,
+    "message": ""
+  },
+  {
+    "runId": "run-002",
+    "testName": "checkout completes with valid card",
+    "severity": "high",
+    "message": "Payment gateway timeout"
+  },
+  {
+    "runId": "run-002",
+    "testName": "cart persists across refresh",
+    "severity": null,
+    "message": ""
+  },
+  {
+    "runId": "run-002",
+    "testName": "tax calculation accuracy",
+    "severity": "medium",
+    "message": "Rounding discrepancy detected"
+  },
+  {
+    "runId": "run-003",
+    "testName": "search returns relevant results",
+    "severity": null,
+    "message": ""
+  },
+  {
+    "runId": "run-003",
+    "testName": "filter by category",
+    "severity": "low",
+    "message": "Incorrect sort order"
+  },
+  {
+    "runId": "run-003",
+    "testName": "export report as CSV",
+    "severity": "high",
+    "message": "File generation failed with 500 error"
+  },
+  {
+    "runId": "run-003",
+    "testName": "mobile layout responsiveness",
+    "severity": null,
+    "message": ""
+  },
+  {
+    "runId": "run-004",
+    "testName": "session expires after inactivity",
+    "severity": "medium",
+    "message": "Session remained active beyond timeout"
+  },
+  {
+    "runId": "run-004",
+    "testName": "password reset email sent",
+    "severity": null,
+    "message": ""
+  },
+  {
+    "runId": "run-004",
+    "testName": "rate limiting prevents abuse",
+    "severity": "high",
+    "message": "API allowed excessive requests"
+  },
+  {
+    "runId": "run-005",
+    "testName": "rate limiting prevents abuse",
+    "severity": null,
+    "message": ""
+  },
+  {
+    "runId": "run-005",
+    "testName": "login should reject invalid password",
+    "severity": null,
+    "message": ""
+  },
+  {
+    "runId": "run-005",
+    "testName": "password reset email sent",
+    "severity": null,
+    "message": ""
+  }
+]
